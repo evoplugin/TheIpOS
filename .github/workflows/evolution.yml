@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: NuloraOS/NuloraOS.github.io
+          repository: evoplugin/evoplugin.github.io
           ref: apt
       - uses: actions/setup-node@v4
         with:
